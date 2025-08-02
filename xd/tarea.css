@@ -1,0 +1,150 @@
+body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+        background: #f4f8fb;
+      }
+      header {
+        background: #0b4f6c;
+        padding: 18px 0 10px 0;
+        border-radius: 0 0 18px 18px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        text-align: center;
+      }
+      .titulo-animado {
+        font-size: 2.5rem;
+        color: #ebab4b;
+        letter-spacing: 2px;
+        margin: 0;
+        animation: aparecer 1.2s cubic-bezier(.68,-0.55,.27,1.55) both;
+      }
+      @keyframes aparecer {
+        0% { opacity: 0; transform: translateY(-60px) scale(0.7);}
+        80% { opacity: 1; transform: translateY(10px) scale(1.05);}
+        100% { opacity: 1; transform: translateY(0) scale(1);}
+      }
+      nav {
+        background: #cbb9a8;
+        padding: 10px 0;
+        text-align: center;
+        margin-bottom: 24px;
+      }
+      nav a {
+        color: #0b4f6c;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 10px 24px;
+        border-radius: 6px;
+        margin: 0 6px;
+        transition: background 0.3s, color 0.3s, transform 0.3s;
+        font-size: 1.1rem;
+        display: inline-block;
+      }
+      nav a:hover {
+        background: #ebab4b;
+        color: #fff;
+        transform: scale(1.08);
+      }
+      .main-content {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 32px;
+        max-width: 1200px;
+        margin: 30px auto 0 auto;
+        padding: 0 20px;
+      }
+      .cartas-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 28px;
+        align-items: stretch;
+      }
+      .carta {
+        background: #fff;
+        border: 2px solid #ebab4b;
+        border-radius: 14px;
+        box-shadow: 0 4px 16px 0 rgba(36,36,36,0.10);
+        overflow: hidden;
+        transition: transform 300ms, background-color 1.2s, box-shadow 300ms;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        cursor: pointer;
+        min-width: 200px;
+        max-width: 260px;
+        margin: auto;
+      }
+      .carta:hover {
+        transform: scale(1.07) rotate(-2deg);
+        background: #f9e7c2;
+        box-shadow: 0 8px 24px 0 rgba(36,36,36,0.18);
+      }
+      .carta img {
+        width: 100%;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        border-radius: 14px 14px 0 0;
+      }
+      .carta .container {
+        padding: 16px 12px 18px 12px;
+        text-align: center;
+      }
+      .carta h4 {
+        margin: 8px 0 4px 0;
+        font-size: 1.2rem;
+        color: #0b4f6c;
+      }
+      .carta p {
+        margin: 0;
+        color: #555;
+        font-size: 1rem;
+      }
+      .aside-info {
+        background: #e3eaf2;
+        border-radius: 12px;
+        padding: 24px 18px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        margin-bottom: 24px;
+      }
+      .aside-info h3 {
+        margin-top: 0;
+        color: #0b4f6c;
+      }
+      .iframe-center {
+        display: flex;
+        justify-content: center;
+        margin: 18px 0;
+      }
+      .contacto {
+        background: #ebab4b;
+        color: #fff;
+        border-radius: 12px;
+        padding: 18px 14px;
+        margin-top: 18px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      }
+      .contacto h2 {
+        margin-top: 0;
+      }
+      @media (max-width: 900px) {
+        .main-content {
+          grid-template-columns: 1fr;
+        }
+        .cartas-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 600px) {
+        .cartas-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        margin-top: 20px;
+      }
